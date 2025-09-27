@@ -1,0 +1,1252 @@
+[
+  {
+    "_id": "523bca6f0c840b356b43001048b2195829209c786a18ec30964adc54afe7bd02",
+    "source": {
+      "filename": "1205467-de-Commodity Structured Products_de_1617185.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1205467-de-Commodity Structured Products_de_1617185.pdf",
+      "filesize_bytes": 601654,
+      "ingested_at": "2025-09-26T17:54:50.089582+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS's Chief Investment Office (CIO) suggests that investors with high risk tolerance consider the new Autocall BRC on Brent crude oil. The CIO forecasts Brent prices to reach $80 per barrel by June 2025, driven by declining inventories and a balanced market. Impact: This product offers a potential yield through coupon payments while providing exposure to Brent oil. Risks: Limited to coupon payments, subject to market volatility, and potential loss of capital if the issuer defaults. What to watch: Market volatility, oil inventory levels, and issuer creditworthiness. The product is available in USD, EUR, and CHF with varying coupon rates and barriers. General: UBS is marketing a new investment product called Autocall BRC for Brent crude oil. It offers potential returns through coupon payments while providing exposure to oil prices. The CIO expects Brent prices to rise to $80 by June 2025 due to declining inventories and a balanced market. However, there are risks, including market volatility and potential issuer default. The product is available in multiple currencies with different coupon rates and barriers. Investors should consider these factors before investing.",
+      "general": "UBS is offering a new investment product called Autocall BRC for Brent crude oil. The product provides potential returns through coupon payments while giving exposure to oil prices. The bank's investment team expects Brent prices to rise to $80 by June 2025 due to declining oil inventories and a balanced market. However, there are risks, including market volatility and the possibility of losing money if the issuer defaults. The product is available in different currencies with varying returns and conditions. Investors should carefully consider these factors before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "fa5e2fe2c0c457b217a465dacdff97688b87b33bd075ae5e31ebfb5adc9ccb5b",
+    "source": {
+      "filename": "1205467-en-Commodity Structured Products_en_1616667.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1205467-en-Commodity Structured Products_en_1616667.pdf",
+      "filesize_bytes": 594216,
+      "ingested_at": "2025-09-26T17:54:58.713113+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: Oil prices are expected to remain volatile due to market panic and potential trade war impacts. The UBS CIO has reduced its Brent Crude oil forecast to USD 68/bbl in 12 months.  \nImpact: Investors seeking defensive commodity exposure or yield can consider the Autocall BRC on Brent Crude Oil.  \nRisks: Market volatility, potential recession, and currency fluctuations may affect oil prices and the product's performance.  \nWhat to watch: Global economic indicators, trade policy developments, and oil demand trends.  \nNote: This material is for marketing purposes and not personal investment advice. The product offers a coupon payment and early redemption features, with barriers set at 65-70% for USD, 11.00% p.a. coupon. It is tradable in UBS Mobile & e-Banking.",
+      "general": "UBS is offering a new investment product called Autocall BRC on Brent Crude Oil. This product gives investors exposure to oil prices while offering a guaranteed return if the price stays within a certain range. The product is available in USD, EUR, and CHF, with a 11% annual coupon for the USD version. It's designed for investors who want to earn a yield while managing risk in volatile markets. However, the product's performance depends on oil prices and global economic conditions, including the potential impact of trade wars. Investors should consider their risk tolerance and market outlook before investing. The product is now available for purchase in UBS Mobile & e-Banking."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "6aa6d7ce8908e5dc12362552a85266eebc5c40c266e3103a6d068941d95f8fb9",
+    "source": {
+      "filename": "1228571-en-Derivatives Strategy_en_1616417.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1228571-en-Derivatives Strategy_en_1616417.pdf",
+      "filesize_bytes": 1691743,
+      "ingested_at": "2025-09-26T17:55:09.955742+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The market-implied volatility of financial assets often exceeds subsequent realized volatility, creating a risk premium that can be harvested for income. The positive correlation between equities and bonds in recent years has reduced the diversification benefits of a balanced portfolio, prompting a search for alternative and uncorrelated return sources. Volatility risk premia (VRP) offer an attractive risk-return profile due to their low correlation to traditional risk premia like equity, duration, and credit.  \nImpact: The CIO Cross-Asset Short-Volatility Portfolio is designed to generate consistent returns while minimizing drawdowns through diversification across multiple assets, embedding defensive mechanisms, and actively managing exposures. This approach can improve the risk-return profile of a portfolio and enhance diversification.  \nRisks: The strategy involves selling market insurance (volatility or options), which carries risks of significant losses during heightened volatility events. Other risks include prolonged periods of low volatility risk premia, unexpected spikes in volatility, and the limitations of diversification due to the interconnectedness of markets.  \nWhat to watch: The performance of the portfolio will depend on the ability to effectively diversify across assets, manage exposures dynamically, and adapt to changing market conditions and volatility premia. Investors should monitor the correlation between VRP and asset returns, the distribution of VRP (which is skewed to the left), and the evolving landscape of derivative instruments.  \n",
+      "general": "UBS is introducing a new investment strategy to generate income by selling volatility across multiple assets. This approach aims to improve portfolio diversification and risk-return profile, especially when traditional asset classes like bonds and equities are highly correlated. The strategy involves three key elements: diversification across assets, defensive mechanisms to limit drawdowns, and active management to optimize exposure to volatility premia. While the strategy can generate stable returns, it also carries risks, such as significant losses during market shocks and periods of low volatility risk premia. The portfolio is designed for income-oriented investors, those seeking to enhance portfolio diversification, and those looking for alternative investments. Investors should closely monitor the strategy's performance and the evolving market conditions to assess its effectiveness."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "d02264dcaff399ba462bd08a640fd0e09a4ed7c4087fd564b75bb72b313cf4b8",
+    "source": {
+      "filename": "1234475-en-Transformational Innovation Opportunities (TRIO)_en_1616189.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1234475-en-Transformational Innovation Opportunities (TRIO)_en_1616189.pdf",
+      "filesize_bytes": 8685794,
+      "ingested_at": "2025-09-26T17:55:47.866513+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: AI, particularly generative AI, is seen as a transformative innovation with significant potential to impact various sectors. The AI value chain includes enabling (data centers, compute resources), intelligence (large language models), and application layers (AI-powered software). The sector is expected to see significant growth, with estimates suggesting USD 331bn in annual capex by 2027 for the enabling layer and USD 395bn in revenue opportunities for the application layer by 2027.  \nImpact: AI drives productivity and new revenue streams but also raises concerns about job displacement, data privacy, and energy demand. The US and China are leading in AI development, but their rivalry is intensifying, particularly in semiconductors and AI.  \nRisks: Data privacy, job displacement, and energy demand are key risks. Geopolitical tensions, particularly between the US and China, may restrict access to advanced technology and exacerbate AI tensions.  \nWhat to watch: Investors should monitor the development of AI applications, regulatory frameworks, and the evolving US-China tech rivalry, particularly in semiconductors and AI. The potential for quantum computing to become a new geopolitical focal point is also worth watching.  \n",
+      "general": "Artificial intelligence (AI), especially generative AI, is transforming industries and driving new revenue streams. However, it also raises concerns about job displacement, data privacy, and energy demand. The US and China are leading in AI development, but their rivalry is intensifying, particularly in semiconductors and AI. This could lead to restrictions on technology access and exacerbate tensions. AI has the potential to help achieve sustainable development goals but also risks exacerbating inequality if not managed properly. Regulatory frameworks are evolving to address these challenges, with a focus on data privacy, ethical AI, and ensuring equitable access to benefits. Investors should manage risks but also recognize the underlying demand for AI remains strong."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "chunk_reduce",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 3
+      }
+    }
+  },
+  {
+    "_id": "fb7307c18d7f19fcba3b53d7aacb288029e4c0ef2a01a6dbf936c3bcc7fd8896",
+    "source": {
+      "filename": "1310095-en-Asia Pacific equities_en_1619431.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1310095-en-Asia Pacific equities_en_1619431.pdf",
+      "filesize_bytes": 1800140,
+      "ingested_at": "2025-09-26T17:55:58.572809+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The report focuses on dividend harvesting in ASEAN markets, particularly in Southeast Asia, where high dividend yield stocks are expected to re-rate and outperform as bond yields fall. The average 2025E dividend yield for ASEAN is 4.6%, higher than other regions. The strategy emphasizes quality companies with consistent dividend-paying records and strong free cash flows.\nImpact: Dividend investing is expected to gain relevance as interest rates fall, with high dividend yield stocks likely to re-rate and yield spreads expand. A weaker USD and potential rate cuts by Asian central banks following the Fed could further support ASEAN equities. Historically, dividends have contributed significantly to long-term total shareholder returns in Asia, especially in ASEAN (76%).\nRisks: Higher-for-longer rates due to strong US economic data or renewed inflation pressure could delay the rate-cutting cycle. Earnings recession could reduce dividends if earnings decline. A faster-than-expected rate cut trajectory might pressure net interest margins for banks. Regulatory restrictions could temporarily cap dividend payments, though this is a low-probability event. Valuations are currently at a 12-month forward P/E of 14.2x, 110 bps above the benchmark.\nWhat to watch: Monitor Fed rate cut expectations, USD strength, and earnings trends in ASEAN. Also, watch for any regulatory changes affecting dividend payments.",
+      "general": "In ASEAN, high dividend yield stocks are expected to perform well as interest rates fall, with the region offering an average 2025E dividend yield of 4.6%. This strategy focuses on quality companies with strong cash flows and consistent dividend payments. A weaker USD and potential rate cuts by Asian central banks could further boost these stocks. However, risks include higher-than-expected interest rates, earnings declines, and regulatory restrictions on dividend payments. Historically, dividends have been a major contributor to long-term returns in Asia, especially in ASEAN."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "0552507850b81edb3226d5345e9bbdad9b009ea5a9b9f10bb105dce81ecc236b",
+    "source": {
+      "filename": "1332087-de-EQ Structured Products_de_1620597.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1332087-de-EQ Structured Products_de_1620597.pdf",
+      "filesize_bytes": 569177,
+      "ingested_at": "2025-09-26T17:56:14.794137+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS Chief Investment Office (CIO) has downgraded its view on US equities from 'Attractive' to 'Neutral' following a strong market recovery. The neutral stance reflects a belief in the ongoing bull market, but acknowledges potential headwinds from economic adjustments, such as higher tariffs. The S&P 500 Buy on Dips Note aims to capitalize on market dips by offering a structured product with 25% initial equity exposure and 75% cash, with potential for rebalancing at predefined trigger levels. The product offers annual interest payments on the cash component and can be accessed through UBS Mobile & E-Banking.  \n\nImpact: The note allows investors to potentially buy the S&P 500 at lower levels during market corrections, enhancing capital growth potential if the market recovers. It provides a structured approach to investing in a market that CIO expects to continue rising over the next year.  \n\nRisks: Potential for underperformance if the market consistently rises, similar potential loss as a direct investment if trigger levels are reached, and no dividend payments during the product's term. The issuer's credit risk is also a concern.  \n\nWhat to watch: Market volatility, economic data, and the effectiveness of the trigger levels in capturing dips.  \n\nNote: This document is for marketing purposes and not investment advice. It is not a research report, prospectus, or offer to buy or sell securities. The product is subject to legal and regulatory restrictions and may not be suitable for all investors.  \n\nDisclaimer: UBS is not responsible for any consequences or losses resulting from actions based on this document. The information is not tailored to individual circumstances or needs.  \n\nFor more information, consult the SP Finder or speak with a UBS representative.",
+      "general": "UBS has changed its view on US stocks from 'attractive' to 'neutral' after a recent market surge. This doesn't mean they think stocks will fall, but they see potential challenges from things like higher tariffs. To help investors, UBS is offering a special product called the S&P 500 Buy on Dips Note. This product lets you invest in the S&P 500 with a twist: it starts with 25% in stocks and 75% in cash. If the market drops to certain levels (like 95%, 90%, or 85% below its recent high), it automatically buys more stocks with the cash, helping you buy at lower prices.  \n\nThe product pays interest on the cash part and can be bought through UBS's online banking. It's designed for people who think the market will go up in the long run but might see some bumps along the way.  \n\nBut there are risks: if the market keeps going up, you might not do as well as if you just bought stocks directly. And if the market drops too much, you could lose money, just like if you owned the stocks directly. Also, you won't get any dividends from the stocks while you own this product.  \n\nThis product is for people who are comfortable with these risks and want a structured way to invest in the S&P 500. It's not for everyone, and you should talk to a financial advisor to see if it fits your goals and risk tolerance.  \n\nRemember, this is just a summary, and the full details are in the official documents. The information is for marketing purposes and not personal advice. UBS is not responsible for any losses if you use this information to make investment decisions."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "3b015148ac15464f3c7be356d31775855506e6f8dafb82c55a2f4a65ee3c326e",
+    "source": {
+      "filename": "1332087-en-EQ Structured Products_en_1620518.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1332087-en-EQ Structured Products_en_1620518.pdf",
+      "filesize_bytes": 564845,
+      "ingested_at": "2025-09-26T17:56:26.540785+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS has issued a new Buy on Dips Note for the S&P 500, designed to capitalize on market dips. The product offers 25% equity exposure and 75% cash component, with yearly interest payments of 5.15-5.65%. It switches to full equity exposure at pre-defined trigger levels (95%, 90%, 85%) to allow investors to buy at lower prices. The product is issued by Barclays and available in USD, EUR, and CHF.  \nImpact: The product aims to provide a structured way to invest in the S&P 500 during market dips, potentially benefiting from future price rebounds.  \nRisks: Investors may underperform a direct investment if the market continuously performs well. If all trigger levels are reached, the potential loss is similar to a direct investment. The coupon is only paid on the cash component, and no dividends are paid. Investors are fully exposed to issuer default risk.  \nWhat to watch: Market performance, trigger level activations, and issuer creditworthiness.  \nNote: This material is for marketing purposes and should not be considered personal investment advice. The product is now available in UBS e-Banking.",
+      "general": "UBS has launched a new investment product called the Buy on Dips Note for the S&P 500. The idea is to buy stocks when the market drops, hoping they'll go back up. The product gives you 25% of your money in stocks and 75% in cash, with interest on the cash part. If the S&P 500 drops to certain levels (95%, 90%, 85%), more of your money will automatically go into stocks. This could help you buy at lower prices if the market recovers. But there are risks: if the market keeps going up, you might not do as well as if you just bought stocks directly. And if the market drops too much, you could lose money like if you had bought stocks directly. The product also doesn't pay dividends and you could lose all your money if the bank that issued it goes bankrupt. The product is available in different currencies and can be bought through UBS's online banking. Remember, this is just a marketing idea and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "884346566d77895799fc46f2c26e73e740100a4ec7c59235e144a5d8d9a58b94",
+    "source": {
+      "filename": "1346907-en-Asia Pacific bonds_en_1619041.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1346907-en-Asia Pacific bonds_en_1619041.pdf",
+      "filesize_bytes": 10186425,
+      "ingested_at": "2025-09-26T17:57:21.796213+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Asia credit market has expanded to USD 1 trillion since 2010, driven by cheap USD funding and global investor demand. The market is skewed toward investment grade (IG) credits, with China accounting for 35% but expected to decline to 24% by 2026. Asia IG spreads are at historical tights but all-in yields remain attractive. Asia HY spreads are elevated due to China HY property defaults but are expected to normalize. The authors prefer Asia IG over HY due to tighter valuations and expect returns to pick up to 4-5% in 2H24 driven by Fed rate cuts. Key risks include secondary market liquidity, concentration risk in China, transparency issues, and corporate governance concerns. Issuer updates include central SOEs like China Development Bank, Sinopec, and State Grid, which are viewed as systemically important and likely to receive government support. Local SOEs and LGFVs face higher risks due to leverage and government support uncertainties, but some, like Shandong Hi-speed Group, are seen as high-beta candidates due to government support. Tech issuers like Alibaba, Tencent, and Baidu are viewed as quality credits with stable outlooks, while Meituan and Weibo face more competition and market risks. The report provides detailed financial and credit metrics for various issuers and sectors, highlighting key risks and opportunities. Impact: The market's skew toward IG credits and expected returns driven by Fed rate cuts present opportunities for investors. Risks: Secondary market liquidity, concentration in China, transparency, and corporate governance are key concerns. What to watch: China's credit market evolution, Fed rate decisions, and issuer updates. Risks: Secondary market liquidity, concentration risk in China, transparency issues, and corporate governance concerns.",
+      "general": "The Asia credit market has grown to $1 trillion since 2010, driven by cheap funding and global demand. Most of the market is now investment grade, with China making up 35% but expected to drop to 24% by 2026. While spreads are tight, yields remain attractive. The authors prefer investment grade over high yield due to better valuations and expect returns to rise to 4-5% by the second half of 2024. However, risks include poor liquidity, too much focus on China, transparency issues, and corporate governance concerns. Key issuers include central Chinese state-owned enterprises, local state-owned enterprises, and tech companies. The report also highlights risks and opportunities for different sectors and issuers."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "chunk_reduce",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 4
+      }
+    }
+  },
+  {
+    "_id": "3a4b1820dfdd1ae47b21690a24374219c835660097213864a32b3df64d20efcc",
+    "source": {
+      "filename": "1370527-de-EQ Structured Products_de_1621249.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1370527-de-EQ Structured Products_de_1621249.pdf",
+      "filesize_bytes": 521718,
+      "ingested_at": "2025-09-26T17:57:31.709500+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO maintains a neutral view on Swiss equities. The Autocall BRC on Nestlé, Roche, and Novartis offers an alternative strategy for investors seeking to generate returns amid market volatility. The Swiss economy faces potential risks from US tariffs and further SNB rate cuts.  \nImpact: The product provides a 5.60% annual coupon, with 100% principal repayment if no barrier (64% to 69%) is breached. It offers regular payouts and potential for better performance in stable markets.  \nRisks: Limited to coupon payments; principal repayment tied to worst-performing stock if barriers are breached; potential for reinvestment risk and issuer/guarantor default.  \nWhat to watch: Market volatility, SNB rate decisions, and US trade policy.  \nNote: This document is for marketing purposes and not personal investment advice. Product details and scenario analyses are available in SP Finder. The information is subject to MAR and other regulatory requirements.",
+      "general": "UBS is offering a new investment product called Autocall BRC on Nestlé, Roche, and Novartis. This product gives investors a chance to earn a 5.60% annual return, as long as the value of these stocks doesn't drop too low. The product also lets investors get some of their money back regularly. But there are risks: if the stocks do poorly, investors might not get all their money back, and if UBS has financial trouble, investors could lose everything. This product is for people who want to invest in Swiss companies but also want some protection if the market gets rocky. It's available until July 9, 2025, and can be bought through UBS's mobile and online banking systems."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "73debb0da45bc6e94bd8decb575ab6e1e772031e2766d2757f4c15dc78832077",
+    "source": {
+      "filename": "1370527-en-EQ Structured Products_en_1621244.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1370527-en-EQ Structured Products_en_1621244.pdf",
+      "filesize_bytes": 518882,
+      "ingested_at": "2025-09-26T17:57:39.924063+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) maintains a Neutral view on Swiss equities, advising investors to focus on balanced portfolios and quality stocks. Impact: The Autocall BRC on Nestle, Roche, Novartis offers a 5.60% coupon and 100% nominal value redemption if no barrier is breached. It provides regular cash-out opportunities and outperforms direct investment in stable markets. Risks: Limited return to the coupon, potential worst-of redemption if barriers are breached, reinvestment risk, and issuer default risk. What to watch: Market volatility, issuer default risk, and reinvestment conditions. The product is available until 09.07.2025 and can be subscribed to via UBS Mobile & e-Banking.",
+      "general": "UBS is offering a new investment product called Autocall BRC on Swiss stocks like Nestle, Roche, and Novartis. It pays 5.60% interest and returns your money if the stocks don't fall too much. But if one of the stocks does badly, you might only get back what the worst-performing stock is worth. This product is available until July 9th and can be bought through UBS's online banking. It's not for everyone—it comes with risks like losing your money if UBS or the stocks have problems. This is a marketing pitch, so think carefully before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "f2b4bfcbecb26047d24329d6474c20163f42a815419b9e2cc8f659f04d1ee479",
+    "source": {
+      "filename": "1375647-de-EQ Structured Products_de_1621620.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1375647-de-EQ Structured Products_de_1621620.pdf",
+      "filesize_bytes": 322016,
+      "ingested_at": "2025-09-26T17:57:49.020235+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) has rated global equities as 'Neutral' with potential upside by year-end. Impact: The Autocall Barrier Reverse Convertible (BRC) on global indices offers a 8.00% annual coupon and conditional capital protection with a barrier of 63-68%. Risks: Limited to coupon payments; potential for reduced or no return if barrier is breached; issuer/guarantor default risk. What to watch: Market volatility, issuer/guarantor creditworthiness, and potential for early redemption. The product is available in CHF, EUR, and can be easily purchased through UBS E-Banking.",
+      "general": "UBS suggests a 1.5-year Autocall BRC on global indices for investors seeking defensive equity exposure with potential upside. The product offers an 8% annual coupon and conditional capital protection. However, it comes with risks like limited returns, potential loss if the index falls below the barrier, and issuer/guarantor default risk. The product is available in CHF, EUR, and can be bought through UBS E-Banking. Investors should monitor market volatility and the issuer/guarantor's creditworthiness. This product is not suitable for all investors and past performance is not a guarantee of future results."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "9c6bdb0e83cc9e18cd2913ac15fd4880d35256fd6801e8151551acebff3c994c",
+    "source": {
+      "filename": "1375647-en-EQ Structured Products_en_1621363.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1375647-en-EQ Structured Products_en_1621363.pdf",
+      "filesize_bytes": 317434,
+      "ingested_at": "2025-09-26T17:57:58.899783+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Autocall BRC on Global Indices is a structured product offered by UBS, designed to provide a yield of 8.00% p.a. with conditional capital protection and an early redemption feature. The product is linked to the worst-of SMI, S&P 500, and Euro STOXX 50 indices.  Impact: This product can help investors earn yield on cash while maintaining defensive equity exposure. The UBS CIO sees upside in global markets by year-end, despite current volatility.  Risks: The return is limited to the coupon payment, and early redemption may be linked to negative underlying performance. There is also reinvestment risk and issuer default risk. What to watch: The performance of the underlying indices, market volatility, and any changes in issuer creditworthiness.  Note: This material is for marketing purposes only and should not be considered as personal investment advice.",
+      "general": "UBS is offering a structured product called Autocall BRC on Global Indices. This product pays an 8% annual yield and has a feature that allows you to get your money back early if certain conditions are met. It's linked to major stock market indexes like the S&P 500 and Euro STOXX 50. The bank's investment team thinks the global markets will do well by the end of the year, despite current uncertainty. However, there are risks. You might not get the full return if the markets drop too much, and there's a chance you might not be able to invest the money back at the same conditions if you get it back early. Also, if UBS itself has financial trouble, you could lose your money. This product is available in different currencies and can be bought through UBS's online banking system. Remember, this is just a marketing idea and not personalized investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "143f4bb3a960d86902a9839c484985ba9f8664119c3115890a8ef12178646557",
+    "source": {
+      "filename": "1544620-de-EQ Structured Products_de_1625630.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1544620-de-EQ Structured Products_de_1625630.pdf",
+      "filesize_bytes": 311387,
+      "ingested_at": "2025-09-26T17:58:08.521196+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) views European insurance companies as relatively robust, with valuations attractive given higher profitability. However, future profitability is subject to risks due to recent interest rate cuts and concerns over growth prospects. Impact: The Autocall Barrier Reverse Convertible (BRC) on Helvetia, Swiss Life, and Swiss Re offers a defensive equity exposure with an 8.30% annual coupon. The product provides regular coupon payments and the potential for early redemptions. Risks: The return is limited to the coupon, and the redemption value depends on the worst-performing underlying stock if any barrier is breached. There is also a risk of issuer default and reinvestment risk. What to watch: Market performance of the underlying stocks, interest rate movements, and issuer creditworthiness. The product is available for 18 months and can be traded via UBS Mobile & e-Banking.",
+      "general": "UBS is offering an investment product called Autocall BRC on Helvetia, Swiss Life, and Swiss Re. This product gives investors a way to earn a fixed 8.3% return each year for 18 months, with the possibility of early payouts. However, if any of the three stocks perform poorly, investors might not get their full money back. The product is seen as a way to get some return on cash while avoiding the risks of investing directly in stocks. But there are risks, like the possibility that the company issuing the product could fail, or that investors might not be able to reinvest their money at the same rate. The product is available through UBS's online platforms and is designed for those who want a relatively safe way to earn some money from their investments."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "20228a1ae75d61d8011a3b77b83be967d08b8e7fad0ec2fe3a224f2c3bd258d3",
+    "source": {
+      "filename": "1544620-en-EQ Structured Products_en_1625611.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1544620-en-EQ Structured Products_en_1625611.pdf",
+      "filesize_bytes": 308098,
+      "ingested_at": "2025-09-26T17:58:16.387451+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) highlights European insurance companies as relatively healthy with attractive valuations. The Swiss insurance sector, particularly Swiss Re, Swiss Life, and Helvetia, is seen as a defensive equity exposure opportunity.  Impact: The Autocall BRC on Swiss Insurance offers a 8.30% coupon payment with potential early redemption. It outperforms direct investment in stable markets.  Risks: Limited return, potential worst-of redemption, reinvestment risk, and issuer default risk.  What to watch: Valuations, profitability, and reinvestment conditions.  The 18-month CHF product is issued by JP Morgan and tradable in UBS Mobile & e-Banking.",
+      "general": "UBS suggests a new investment product for those seeking yield. The Autocall BRC on Swiss Re, Swiss Life, and Helvetia offers an 8.30% coupon and potential early redemption. It's seen as a defensive play in a healthy insurance sector. However, there are risks: limited returns, potential worst-case redemption, and issuer default. The product is available via UBS Mobile & e-Banking. It's important to note that this is for marketing purposes and not personal investment advice. UBS also highlights the importance of understanding the product's structure and risks before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "8d51b7954239f2512589bab1dd4dc0361db07c19594944fbc82dbe0003e9294e",
+    "source": {
+      "filename": "1559680-de-Strukturierte Produkte _ Aktien_de_1626089.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1559680-de-Strukturierte Produkte _ Aktien_de_1626089.pdf",
+      "filesize_bytes": 295322,
+      "ingested_at": "2025-09-26T17:58:26.941107+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The growing popularity of sustainable investing (SI) reflects changing investor attitudes and risk-return profiles. UBS has created a Partizipationsschein linked to its Equity Preference List (EPL) for Sustainable Investments, offering exposure to a carefully selected basket of global leaders in sustainability. The product aims to provide efficient and convenient access to SI themes while dynamically adjusting to changes in the CIO's views and market conditions.  \nImpact: The Partizipationsschein offers 100% participation in the performance of the underlying EPL, with a 7-year term and availability on the secondary market in USD. It is designed to help investors benefit from UBS's research and expertise in SI.  \nRisks: Significant capital loss is possible, with no capital protection. Early redemption may expose investors to reinvestment risk, and they are fully exposed to the issuer's default risk.  \nWhat to watch: Monitor changes to the EPL and market conditions, as these will impact the performance of the Partizipationsschein.  \nNote: This summary is for marketing purposes and not personal investment advice. It is essential to read the full disclaimer and product information before making any investment decisions.",
+      "general": "UBS has launched a new investment product called a Partizipationsschein, which tracks a list of sustainable investment leaders. This product is designed to make it easy for people to invest in companies that do well on environmental, social, and governance (ESG) criteria. The product offers 100% participation in the performance of the underlying list and can be traded on the secondary market. However, it comes with risks, including the possibility of losing all or part of the investment. The product's performance will change if UBS updates the list of companies it tracks. This product is part of UBS's effort to meet growing demand for sustainable investments and reflects the bank's research and expertise in this area. It's important to read all the details and warnings before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "8bec041207db8d0e97e7f487eb6d04a8db4075f7acb557e58f8ce273622de1fc",
+    "source": {
+      "filename": "1559680-en-EQ Structured Products_en_1626019.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1559680-en-EQ Structured Products_en_1626019.pdf",
+      "filesize_bytes": 269283,
+      "ingested_at": "2025-09-26T17:58:35.696147+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: Sustainable investing is increasingly popular, driven by both changing investor mindsets and evolving risk/return profiles. UBS CIO has developed a 'Sustainable investing, global leaders' Equity Preference List (EPL) to capture this theme. Impact: A Participation Certificate (PC) linked to this EPL offers efficient and easy access to a selected basket of stocks, with 100% participation in performance, dynamic rebalancing, and a tenor of 7 years (extendable). Risks: Significant capital loss possible, exposure to issuer default, and reinvestment risk if early redemption occurs. What to watch: Market performance, CIO adjustments to the EPL, and any changes in issuer creditworthiness. This material is for marketing purposes and should not be considered investment advice.",
+      "general": "UBS is offering a new way to invest in sustainable companies. This involves choosing stocks that do well financially but also follow good environmental, social, and governance practices. The bank has created a special investment product called a Participation Certificate that follows a list of these 'sustainable' stocks. The certificate gives you a chance to invest in these stocks without having to pick them yourself. However, there are risks: you could lose money, the investment might not perform well, or the bank issuing the certificate could have problems. This product is designed for people who want to invest in companies that are both financially strong and responsible. It's important to remember that this is an investment product and not advice on what to buy or sell. UBS is just showing you this option as part of their marketing efforts."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "9ec1279bb28b91c43103bdb96d8233f6239d066c516d4649d9042e57bedf8d66",
+    "source": {
+      "filename": "1560939-en-Our CIO framework.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1560939-en-Our CIO framework.pdf",
+      "filesize_bytes": 1606959,
+      "ingested_at": "2025-09-26T17:58:45.664016+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "CONTEXT: UBS's Chief Investment Office (CIO) outlines its global equity framework, emphasizing three key perspectives: macroeconomic factors, micro fundamentals (company-specific drivers), and structural transformation. The framework aims to provide a comprehensive view of equity markets by combining these perspectives to identify areas with high return potential.\nIMPACT: The framework suggests that superior equity returns can be achieved by considering multiple perspectives, including economic growth, company-specific factors, and transformational innovations like AI and sustainability. This approach can help investors navigate market shifts and identify opportunities.\nRISKS: The framework acknowledges that the market is dynamic and unpredictable, with risks including economic downturns, interest rate changes, and the impact of technological innovation. It also notes that the performance of individual stocks can be highly concentrated, with a small number of companies driving significant market returns.\nWHAT TO WATCH: Investors should monitor economic indicators, central bank policies, and technological advancements, as these factors can significantly influence equity markets. Additionally, the performance of leading companies in transformational sectors like AI and sustainability will be crucial to watch.\n",
+      "general": "UBS's investment team explains how they look at the stock market by considering three main things: how the economy is doing (like if it's growing or not), what's happening with specific companies (like if they're making money or not), and big changes in the world (like new technology). They think that to make good investments, you need to think about all these things together. They also point out that a small number of really successful companies can make a big difference in how the whole market does. The team will keep people updated on what they think are the best places to invest, but they also warn that the market can change quickly and that past success doesn't guarantee future results."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "a257b7d8ed5a1a877f06966880a722383a90e311642f1fc2ba2e76d7164901d0",
+    "source": {
+      "filename": "1562559-de-Investment Funds_de_1626102.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1562559-de-Investment Funds_de_1626102.pdf",
+      "filesize_bytes": 599783,
+      "ingested_at": "2025-09-26T17:58:54.484084+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: Our Chief Investment Office (CIO) anticipates short-term market gains due to falling interest rates and positive global growth. The US is identified as a preferred market for equities.  \nImpact: Amundi S&P 500 UCITS ETF offers a passive investment solution tracking the S&P 500 Net Total Return Index, representing 80% of US market cap.  \nRisks: The fund is subject to equity market risks, potential tracking errors, and other expenses. Past performance is not indicative of future results.  \nWhat to watch: Market volatility, index composition changes, and fund expenses.  \nNote: This document is for marketing purposes and not personal investment advice. It is not a research report, investment recommendation, or sales document. UBS assumes no liability for the content or any actions based on it.",
+      "general": "UBS's Chief Investment Office sees potential for short-term gains in the US stock market due to falling interest rates and global growth. They suggest the Amundi S&P 500 UCITS ETF as a passive investment option. This ETF tracks the S&P 500 index, which covers 80% of the US market. However, it comes with risks like market volatility and potential tracking errors. Past performance is no guarantee of future results. This information is for marketing and should not be used as personal investment advice. UBS is not responsible for any losses or damages from using this information."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "83f3532f1e2f2616a5505af802101da9ebb3fcf2ad84a37889f04c92a8994818",
+    "source": {
+      "filename": "1562559-en-Investment Funds_en_1626015.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1562559-en-Investment Funds_en_1626015.pdf",
+      "filesize_bytes": 597857,
+      "ingested_at": "2025-09-26T17:59:01.840745+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) anticipates near-term stock market gains due to falling rates and positive global growth. The US is seen as a preferred market. Impact: The Amundi S&P 500 UCITS ETF offers a passive investment in US large caps, tracking the S&P 500 Net Total Return Index. Risks: The fund is riskier than cash or bonds, with potential tracking errors due to market fluctuations, Index changes, transaction costs, and other expenses. What to watch: Monitor market conditions, Index performance, and fund expenses. The information is for marketing purposes and not investment advice.",
+      "general": "UBS's investment team thinks the US stock market could rise soon due to lower interest rates and good global growth. They suggest the Amundi S&P 500 ETF as a way to invest in US big companies. This fund tries to match the S&P 500 index. But it's riskier than cash or bonds, and might not always follow the index closely. You should watch how the market and the fund perform, and be aware of costs. This is for marketing, not personal advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "6c9292aeaef0eca53036aae78860c43d9f950bbcc673ec1c2bbcf920c19621c3",
+    "source": {
+      "filename": "1569999-de-EQ Structured Products_de_1626305.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1569999-de-EQ Structured Products_de_1626305.pdf",
+      "filesize_bytes": 270460,
+      "ingested_at": "2025-09-26T17:59:16.685707+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS introduces a new capital-protected note (CPN) on the S&P 500, the Dolphin CPN, for investors seeking to invest in US equities while managing downside risk. The product offers 100% capital protection at maturity and up to 100% participation in the S&P 500's positive performance up to a 130% barrier. If the S&P 500 rises above the barrier, investors receive a rebate of 12-16% on top of their original investment. The product is issued by Barclays and can be purchased through UBS Mobile & e-Banking until June 26, 2025.  \nImpact: The Dolphin CPN provides a balanced approach for investors who want to benefit from potential US equity market growth while limiting potential losses. This product is particularly relevant in a market environment where the UBS Chief Investment Office has shifted its view on US equities from 'Attractive' to 'Neutral' due to economic uncertainties and potential headwinds from higher tariffs.  \nRisks: The capital protection is only valid at maturity, and investors do not participate in the absolute performance of the S&P 500 if the barrier is triggered. There is also the risk of issuer default, which could result in a total loss of the investment.  \nWhat to watch: Investors should monitor the S&P 500's performance, economic indicators related to tariffs and interest rates, and any changes in market sentiment. The product's rebate structure and potential for additional returns above the barrier make it attractive for those willing to take on some market risk.  \nNote: This document is for marketing purposes and does not constitute investment advice. It is not a personal recommendation or solicitation to invest. Investors should carefully review the product details, including the prospectus and any relevant disclaimers, before making an investment decision.",
+      "general": "UBS has launched a new investment product called the Dolphin CPN on the S&P 500. This product is designed for people who want to invest in US stocks but also want to protect their money if the market goes down. It offers 100% protection of your initial investment if you hold it until it ends, and you can also benefit if the S&P 500 goes up by getting a bonus of 12-16% on top of your money back. The product is available for 2.5 years and can be bought through UBS's online banking system. However, there are risks: the protection only works at the end of the term, and if the market goes up too much, you won't get the full benefit. Also, if the company that issued the product (Barclays) has financial trouble, you could lose all your money. This product is part of UBS's response to a market where they think stocks might not do as well as before because of economic worries like higher tariffs. It's meant for people who are willing to take some risk for the chance of getting a higher return, but it's not for everyone. Before investing, it's important to read all the details and understand the risks."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "be53bce23838368b7df38e887076a2f3c390f701f2fea6d263667731a5349770",
+    "source": {
+      "filename": "1569999-en-EQ Structured Products_en_1626257.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1569999-en-EQ Structured Products_en_1626257.pdf",
+      "filesize_bytes": 268746,
+      "ingested_at": "2025-09-26T17:59:26.818710+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS has introduced a new Dolphin CPN on S&P 500 product. This product offers 100% capital protection on redemption and 100% participation in positive performance up to a 130% barrier. If the S&P 500 rallies above the barrier, investors receive a 12-16% rebate. The product is issued by Barclays and is available for subscription until 26.06.2025. The UBS CIO has downgraded US equities to Neutral due to potential economic headwinds from higher tariffs. Impact: The product provides a capital preservation strategy for investors seeking US equity exposure while managing near-term risks. Risks: Capital protection applies only on redemption, no participation in absolute performance if the barrier is triggered, and investors are exposed to issuer default risk. What to watch: Economic data and S&P 500 performance, issuer creditworthiness, and subscription period.",
+      "general": "UBS has launched a new investment product called Dolphin CPN on S&P 500. This product protects your money if the S&P 500 drops, but also lets you benefit if it goes up. If the S&P 500 rises by 30% or more, you get an extra 12-16% on top of your original investment. UBS thinks the US stock market will still go up, but there might be some bumps along the way because of trade issues. So, this product is good if you want to invest in US stocks but are worried about the short-term. Just remember, your money is safe only if you hold the product until it ends, and you could lose it all if the bank that issued the product goes bankrupt. UBS is also watching how the economy and the S&P 500 perform to see if this product is a good choice for investors."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "8cea7689010a9332d430c4cf35847ab2eb3dc6e2555dc2011d2559425a8070b2",
+    "source": {
+      "filename": "1635700-de-EQ Structured Products_de_1628421.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1635700-de-EQ Structured Products_de_1628421.pdf",
+      "filesize_bytes": 621864,
+      "ingested_at": "2025-09-26T17:59:37.120256+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: Global markets are experiencing significant volatility due to US tariffs, creating opportunities for investors to enter at lower levels. Impact: UBS introduces a Buy on Dips Note on the Euro STOXX 50, allowing investors to increase equity exposure during market downturns while receiving annual interest on cash. The product offers 50% equity and 50% cash initially, with the ability to rebalance to 100% equity if the index falls to 95%, 90%, or 85%. Risks: Potential underperformance if the market remains strong, similar potential loss to direct equity investment if triggers are hit, and no dividend payments. What to watch: Market volatility, potential for further tariffs, and product performance. The note is available in EUR, USD, and CHF, issued by Barclays, and can be traded via UBS Mobile & E-Banking.",
+      "general": "UBS is offering a new investment product called a Buy on Dips Note on the Euro STOXX 50. This allows investors to increase their stock market exposure when prices drop, while also earning interest on the cash part of their investment. The product starts with 50% stocks and 50% cash, but can shift to 100% stocks if the market falls by 5%, 10%, or 15%. The interest rate on the cash part is between 5.5% and 6.5% per year. However, there are risks: if the market doesn't fall, the investment might not perform as well as buying stocks directly, and if the market drops enough to trigger the shift, the potential loss could be similar to owning the stocks directly. The product is available in different currencies and can be bought through UBS's online banking system. It's important to note that this is not a guarantee of returns and comes with risks, including the possibility that the issuer could fail and investors could lose their money."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "627a2858bd19057734ed8acbad18a3016dfff57291ad0158ca8be50d68ed4060",
+    "source": {
+      "filename": "1635700-en-EQ Structured Products_en_1627442.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1635700-en-EQ Structured Products_en_1627442.pdf",
+      "filesize_bytes": 618140,
+      "ingested_at": "2025-09-26T17:59:47.911982+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS introduces a new Buy on Dips Note on Euro STOXX 50, designed to allow investors to increase equity exposure during market dips while receiving regular cash payments. The product is issued by Barclays and available until 04.07.2025. It initially provides 50% equity and 50% cash exposure, with yearly interest payments of 5.50-6.50% on the cash component. The equity component increases if the underlying index dips to pre-defined trigger levels (95%, 90%, 85%).\nImpact: This product allows investors to potentially buy into the market at lower levels during dips, while still receiving a regular income from the cash component. It is available in EUR, USD, and CHF.\nRisks: Investors may underperform a direct investment in the underlying if the market performs positively. The potential loss could be similar to a direct investment if the third trigger level is reached. The coupon is only paid on the cash component, and no dividends are paid. Investors are fully exposed to the issuer's default risk.\nWhat to watch: Monitor market volatility and the performance of the Euro STOXX 50 index. The product's trigger levels and potential reinvestment at dips are key factors to consider.",
+      "general": "UBS is offering a new investment product called the Buy on Dips Note on Euro STOXX 50. This product allows you to invest in the stock market while also getting regular interest payments on part of your money. If the stock market drops, your investment will automatically buy more of the stock at the lower price. This can be a good way to try to make money when the market goes down. But, there are risks. If the market keeps going up, you might not make as much money as if you just bought the stock directly. And if the market drops too much, you could lose money. The product is available in different currencies and has different interest rates. It's important to understand how it works and the risks before you invest."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "a5a659ced283a20dc43edc78635399ed10232e566fad7ddd19d7797563da8014",
+    "source": {
+      "filename": "1666814-en-Transformational Innovation Opportunities (TRIO)_en_1626328.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1666814-en-Transformational Innovation Opportunities (TRIO)_en_1626328.pdf",
+      "filesize_bytes": 2749286,
+      "ingested_at": "2025-09-26T17:59:57.922217+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office identifies three transformational innovation opportunities (TRIOs) driving equity markets: Artificial Intelligence, Power and resources, and Longevity. Power and resources focuses on electrification value chain investment opportunities, driven by energy transition, data center growth, and grid infrastructure upgrades.  \nImpact: UBS forecasts USD 3.0tr in combined annual investment by 2030 across power generation, energy storage, grid infrastructure, data centers, and transportation and industry. The electrification value chain requires significant investment in electrical equipment, transmission and distribution, and energy storage.  \nRisks: Equipment supply chain constraints, grid capacity limitations, and policy uncertainty could impact investment outcomes.  \nWhat to watch: Grid investment growth, data center capex, and renewable energy adoption.  \n",
+      "general": "UBS sees big investment opportunities in the power and resources sector, driven by the shift to renewable energy and the growth of data centers. They predict $3 trillion in spending by 2030, mostly on grid upgrades, energy storage, and electrical equipment. Key areas include data centers, grid infrastructure, and renewable energy. However, risks include supply chain issues and policy changes. The report highlights the need for grid modernization and the potential for growth in companies involved in these areas. It also notes that while renewable energy is growing, it faces challenges like supply chain risks and competition from China. The report suggests that investors should focus on companies with strong positions in these areas, but also be aware of the risks and uncertainties."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "468af2db59ae8cd6aac0d47918817e75144872732db4145bbc0478a87c3a911d",
+    "source": {
+      "filename": "1672912-de-EQ Structured Products_de_1628419.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1672912-de-EQ Structured Products_de_1628419.pdf",
+      "filesize_bytes": 448094,
+      "ingested_at": "2025-09-26T18:00:10.631433+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS offers participation certificates tied to the CIO's 'Power and Resources' Equity Preference List (EPL), enabling investors to engage with companies in the power and resources sector. The CIO identifies three transformative innovation opportunities driving market growth: AI, power and resources, and longevity. The power and resources opportunity focuses on opportunities in power infrastructure and industrial technology, with electrification seen as the largest opportunity.  The CIO estimates USD 3 trillion in annual investments will be needed for electrification by 2030, driven by AI, electric vehicles, and industrial processes.  This creates opportunities for investors, particularly in critical materials like copper and lithium, which may face supply and geopolitical challenges.  The participation certificates offer 100% participation in the EPL's performance, with dynamic rebalancing to reflect CIO views and market changes.  They are issued by UBS with a seven-year term, available in USD, CHF, and EUR, and can be traded on the secondary market.  Risks include potential loss of capital, reinvestment risk, and issuer default risk.  The product is not suitable for all investors and may not be available or appropriate in all jurisdictions.  The information is for marketing purposes and not personal investment advice.  UBS is not responsible for third-party content or any consequences from using this information.",
+      "general": "UBS is offering a new investment product called participation certificates tied to its Chief Investment Office's (CIO) 'Power and Resources' Equity Preference List (EPL). This allows investors to invest in companies involved in power infrastructure and industrial technology, areas the CIO sees as key for growth due to the global shift towards electrification.  The CIO expects big tech companies to invest around $250 billion in 2025 to support this shift.  This trend also means a growing demand for materials like copper and lithium, which could lead to supply issues and price increases.  The participation certificates offer a way to benefit from the CIO's expertise through active management, with 100% participation in the EPL's performance.  However, there are significant risks, including the potential to lose all invested capital and exposure to the issuer's default risk.  The product is issued by UBS with a seven-year term and can be traded in different currencies.  It's important to note that this product may not be suitable for all investors and is for marketing purposes, not personal investment advice.  UBS is not responsible for any losses or consequences from using this information."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "3725a4f8e0a0cb76e10be3be84593a829d5c051cee4b31619862c65215ad21f5",
+    "source": {
+      "filename": "1672912-en-EQ Structured Products_en_1628046.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1672912-en-EQ Structured Products_en_1628046.pdf",
+      "filesize_bytes": 445802,
+      "ingested_at": "2025-09-26T18:00:19.372484+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS's Chief Investment Office (CIO) identifies three transformational innovation opportunities (TRIOs) driving equity markets: Artificial Intelligence, Power and Resources, and Longevity. The Power and Resources TRIO focuses on electrification, driven by AI, EVs, and industrial processes. Impact: CIO estimates USD 3 trillion annual investment in electrification by 2030, with AI data centers and major tech firms driving infrastructure spending. Risks: Participation Certificates linked to the 'Power and Resources' EPL are not capital protected, carry reinvestment risk, and default risk of the Issuer. What to watch: Dynamic adjustments via rebalancing to align with CIO's views, market changes, and exposure to equipment, utilities, facilitators, and materials companies. The product is available in USD, CHF, and EUR with flexible weights, issued by UBS with a 7-year tenor (extendable).",
+      "general": "UBS's CIO sees big opportunities in electrification, driven by AI, EVs, and industrial processes. They estimate $3 trillion in annual investment by 2030. To tap into this, UBS offers Participation Certificates linked to their 'Power and Resources' Equity Preference List (EPL). These certificates are not capital protected and carry risks like reinvestment and default. They offer dynamic exposure to equipment, utilities, facilitators, and materials companies, with flexible weights in USD, CHF, and EUR. The product adjusts to CIO's views and market changes. Investors should consider these opportunities but be aware of the risks."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "d8da7618c3385b6290f370df5fdab36ea437cd09abf63e51e28607ef4be3c19a",
+    "source": {
+      "filename": "1675894-de-Investment Funds_de_1628264.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1675894-de-Investment Funds_de_1628264.pdf",
+      "filesize_bytes": 604792,
+      "ingested_at": "2025-09-26T18:00:27.111236+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: An investor's portfolio can become complex, potentially leading to a loss of focus on long-term goals, especially during market volatility or concerning financial news. Impact: To mitigate this risk, UBS's Chief Investment Office (CIO) recommends incorporating a 'core' component into wealth management strategies. This core portfolio should be broadly diversified across asset classes, regions, and sectors, allowing for consistent long-term growth. UBS Strategy Funds offer a solution aligned with this CIO view, providing a globally diversified portfolio with systematic risk management. Risks: The funds invest in equities, bonds, and money market instruments, exposing investors to market volatility and potential counterparty risks. Past performance is not a guarantee of future results. What to watch: Market volatility, global economic trends, and fund performance. This document is for marketing purposes only and not personal investment advice.",
+      "general": "Investors often build complex portfolios, but this can lead to losing sight of long-term goals, especially when markets are volatile or news is concerning. UBS suggests a 'core' portfolio to stay focused. UBS Strategy Funds offer a diversified global portfolio managed with risk management, but they come with market volatility and other risks. Past performance is no guarantee of future results. Keep an eye on market conditions and fund performance."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "22255d4cfe1749c0c24160a88f1daa571ad474aa2d0b378ae9507dd6fe1ea56c",
+    "source": {
+      "filename": "1675894-en-Investment Funds_en_1628144.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1675894-en-Investment Funds_en_1628144.pdf",
+      "filesize_bytes": 597178,
+      "ingested_at": "2025-09-26T18:00:33.718839+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Chief Investment Office (CIO) at UBS highlights the importance of a core component in wealth management strategies to maintain long-term goals. Impact: UBS Strategy Funds offer a diversified, global investment portfolio managed with specific investment profiles. Risks: The funds invest in equities, bonds, and money market securities, subject to market fluctuations and potential counterparty risks. What to watch: Investors should consider their risk tolerance and the suitability of these funds for their individual needs. Past performance is not indicative of future results.",
+      "general": "UBS suggests investors use a 'core' portfolio to stay focused on long-term goals. Their Strategy Funds offer a diversified global investment, managed with specific profiles. However, these funds carry risks like market fluctuations and potential losses. Investors should consider their risk tolerance and suitability before investing. Past performance is not a guarantee of future results."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "f05ee70a7c427693c07d6b73a53fc0351bf607f78f9c2b985fb4217f7df6371a",
+    "source": {
+      "filename": "1675912-en-Investment Funds_en_1627981.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1675912-en-Investment Funds_en_1627981.pdf",
+      "filesize_bytes": 588481,
+      "ingested_at": "2025-09-26T18:00:43.475931+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates gold to continue its upward trend in 2025 due to lower interest rates, geopolitical risks, and US government debt concerns. The UBS ETF (CH) Gold (USD) invests in physical gold held in a high-security Swiss vault. The fund is passively managed and directly tied to the LBMA Gold Price index, which is set via an electronic auction platform. The ETF is available in USD, CHF-hedged, and EUR-hedged versions. Impact: The fund provides exposure to gold, a potential hedge against inflation and currency devaluation. Risks: The fund is subject to significant value fluctuations due to its concentration in gold. Investors should have a long-term investment horizon and risk tolerance. Risks include lack of risk diversification, direct dependence on gold performance, and potential losses if active management is not employed. What to watch: Monitor interest rate decisions, geopolitical developments, and central bank gold buying. Past performance is not indicative of future results. This document is for marketing purposes and not personal investment advice. Please refer to the KID or fund prospectus for detailed risk information.",
+      "general": "UBS expects gold to rise in 2025 due to low interest rates, geopolitical tensions, and US debt concerns. The UBS ETF (CH) Gold (USD) invests in physical gold stored in a Swiss vault and tracks the LBMA Gold Price index. The fund is passively managed and available in different currency-hedged versions. While it offers a potential hedge against inflation and currency risks, it is also subject to significant price fluctuations due to its focus on gold. Investors should be prepared for long-term market volatility and consider their risk tolerance before investing. This information is for marketing purposes and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "17de1884f4e2a17688d5b071d5ec58b803c5a6f6b634198eb8e70b279527cdde",
+    "source": {
+      "filename": "1675932-en-Investment Funds_en_1627982.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1675932-en-Investment Funds_en_1627982.pdf",
+      "filesize_bytes": 598017,
+      "ingested_at": "2025-09-26T18:00:53.300493+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates that economic growth, interest rate cuts, and fiscal stimulus will boost oil demand. Despite consensus on oversupply, UBS expects lower-than-expected supply growth due to low prices and cautious OPEC+ production.  \nImpact: The UBS ETF (CH) - CMCI Oil SF offers flexible, transparent, and cost-efficient commodity exposure. The index diversifies across the maturity curve, reducing speculative activity and negative roll yield.  \nRisks: The fund is subject to high commodity price fluctuations. Investors should have a minimum five-year horizon and appropriate risk tolerance. The fund may use derivatives, which carry counterparty risk. Past performance is not indicative of future results.  \nWhat to watch: Monitor economic indicators, global interest rates, and OPEC+ production decisions. Track oil price movements and market sentiment.  \nNote: This document is for marketing purposes and should not be considered as personal investment advice. It is not a recommendation to buy or sell securities. UBS is not responsible for any losses or damages arising from reliance on this information.",
+      "general": "UBS expects oil demand to rise due to economic growth, interest rate cuts, and government spending. While others think there will be too much oil, UBS thinks prices are low enough to limit supply growth. To invest in oil, UBS suggests using their ETF (CH) - CMCI Oil SF. This fund gives you easy access to oil prices without the usual risks of buying oil directly. However, it's important to know that oil prices can change a lot, and the fund may use complex financial tools that can add risk. You should only invest if you're okay with these risks and can wait at least five years. Past performance doesn't guarantee future results, and UBS isn't responsible if you lose money based on this information."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "6733dc0a8c618b5a20ce5a2868a363743fe948024de0687a54dfffc5d318819d",
+    "source": {
+      "filename": "1676291-en-Investment Funds_en_1628039.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676291-en-Investment Funds_en_1628039.pdf",
+      "filesize_bytes": 599204,
+      "ingested_at": "2025-09-26T18:01:01.443320+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO expects AI to be a key investment opportunity over the next decade, with revenue from AI value chain expected to exceed USD 1.1 trillion by 2027. The fund invests in 60-85 technology stocks with a global multi-cap, growth-centric approach, focusing on AI enablers and beneficiaries.  \nImpact: The fund aims to capitalize on the growth of AI applications and the technology sector. It offers a theme-driven, active, bottom-up approach managed by a highly experienced team.  \nRisks: The fund is riskier than cash or bonds due to equity exposure and active management. Concentration risk in the tech sector and potential regulatory changes may impact performance. Past performance is not indicative of future results.  \nWhat to watch: Investors should monitor the development of AI applications, regulatory changes, and the performance of the fund's portfolio.  \n",
+      "general": "UBS sees AI as a big investment opportunity over the next decade. They recommend a fund that invests in tech stocks, especially those related to AI, to benefit from its growth. This fund focuses on global tech companies and uses AI to pick stocks. However, it comes with risks like market volatility and potential regulatory changes. Past performance isn't a guarantee of future results. Investors should keep an eye on how AI develops and how the fund performs."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "4d666391dd91cd9ae4b732aa0857665080757782193ff8e545e28c98f71b074d",
+    "source": {
+      "filename": "1676311-de-Investment Funds_de_1628277.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676311-de-Investment Funds_de_1628277.pdf",
+      "filesize_bytes": 604328,
+      "ingested_at": "2025-09-26T18:01:13.721489+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS's Chief Investment Office (CIO) views artificial intelligence (AI) as a key investment opportunity for the decade. The CIO anticipates significant growth in AI applications, with companies in the AI value chain expected to generate over USD 1.1 billion in revenue by 2027, just five years after the introduction of ChatGPT. To capitalize on this trend, investors should focus on both large-cap companies and innovative startups. Impact: UBS offers the Xtrackers Artificial Intelligence & Big Data UCITS ETF as a solution to invest in this theme. This passive ETF tracks the Nasdaq Global Artificial Intelligence and Big Data Total Net Return Index, providing exposure to up to 100 stocks from developed and emerging markets related to AI, big data, and cybersecurity. Risks: The ETF invests in equities, which carries higher risk than cash or bonds. The fund's focus on a specific theme means its performance may deviate significantly from the broader market. Additionally, the fund has exposure to emerging markets, which are subject to greater political and economic risks. What to watch: Investors should monitor the growth of AI applications, regulatory developments, and the performance of the underlying index. The fund's composition and the broader market trends in AI and big data will be key indicators of its success. The past performance of the ETF is not a guarantee of future results, and investors should carefully review the fund's prospectus and key information document for a full understanding of the risks and opportunities.",
+      "general": "UBS sees artificial intelligence (AI) as a major investment opportunity over the next decade. The bank's Chief Investment Office predicts that AI will drive significant growth, with companies in the AI sector expected to generate over $1.1 billion in revenue by 2027. To benefit from this trend, UBS suggests investors consider both large, established companies and innovative startups. UBS offers an ETF called Xtrackers Artificial Intelligence & Big Data UCITS ETF to help investors tap into this opportunity. This fund tracks an index of stocks related to AI, big data, and cybersecurity from developed and emerging markets. However, investing in this ETF comes with risks, including higher volatility than other investments and exposure to less stable emerging markets. Investors should monitor the growth of AI applications, regulatory changes, and the fund's performance to gauge its success. Past performance is not a guarantee of future results, and it's important to review the fund's details and risks before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "2b5747aa4764805dac8095a13aad7c836907d724af3b9c22893445996253846e",
+    "source": {
+      "filename": "1676311-en-Investment Funds_en_1628140.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676311-en-Investment Funds_en_1628140.pdf",
+      "filesize_bytes": 597395,
+      "ingested_at": "2025-09-26T18:01:24.404761+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO expects artificial intelligence (AI) to be a key investment opportunity, with high investment rates leading to growth in applications. The CIO forecasts companies across the AI value chain to generate over USD 1.1 trillion in revenue by 2027.  \nImpact: AI is expected to drive significant revenue growth across various sectors, with potential for investors to capitalize on both listed megacaps and innovative companies.  \nRisks: The fund invests in equities, which are riskier than cash or bonds. It focuses on a specific theme and may deviate from the broader equity market. The fund also includes exposure to emerging markets, which carry additional risks.  \nWhat to watch: Performance of the fund, market trends in AI and big data, and any regulatory changes affecting the sector.  \nNote: This document is for marketing purposes and should not be considered as personal investment advice. Past performance is no indication of future results. Additional risks are detailed in the Key Information Document (KID) and prospectus of the fund.",
+      "general": "UBS sees artificial intelligence (AI) as a major investment opportunity for the next decade. The bank expects AI to drive significant revenue growth, with companies across the AI value chain potentially generating over $1.1 trillion by 2027. To help investors capitalize on this trend, UBS offers the Xtrackers Artificial Intelligence & Big Data UCITS ETF. This fund provides exposure to up to 100 stocks related to AI, big data, and cybersecurity from developed and emerging markets. However, investing in equities always carries risks, and the fund may not perform as well as the broader market. It also includes exposure to emerging markets, which can be riskier. Past performance is not a guarantee of future results, and investors should consider the fund's risks and read the Key Information Document (KID) and prospectus before investing. This information is for marketing purposes and should not be taken as personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "0589ef4ec88c9f3afae3b4feec79b3433cf881b8141990619a7196a9ac5e50fd",
+    "source": {
+      "filename": "1676693-en-Investment Funds_en_1628015.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676693-en-Investment Funds_en_1628015.pdf",
+      "filesize_bytes": 597622,
+      "ingested_at": "2025-09-26T18:01:34.258443+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates central banks will cut interest rates, reducing cash returns. IG bonds are seen as attractive due to their yields, while diversified fixed income strategies can sustain income. Complementing IG bonds with riskier credit can improve diversification and returns. However, managing fixed income globally requires expertise and flexibility, which UBS recommends delegating to best-in-class managers.  Impact: The Capital Group Multi-Sector Income Fund offers a core multi-sector strategy designed to generate reliable income through dynamic allocation across credit sectors while maintaining a balanced risk profile. It combines four income-generating sectors and is driven by deep fundamental research from an experienced team.  Risks: The fund invests in fixed income securities with credit risk, uses derivatives that can introduce market and counterparty risks, and includes high-yield bonds subject to greater market fluctuations. Past performance is not indicative of future results.  What to watch: Monitor central bank actions, interest rate movements, and the fund's performance against its objectives. Ensure that the fund aligns with the client's risk tolerance and investment goals.",
+      "general": "UBS expects interest rates to drop, making it harder to earn money from cash. They recommend investing in bonds, especially those from big, stable companies, because they pay more interest. UBS also suggests mixing these safe bonds with riskier ones to make more money and spread out risk. However, managing these investments is tricky, so they suggest using a fund managed by experts. One option is the Capital Group Multi-Sector Income Fund, which aims to give steady income by investing in a mix of bond types. But, there are risks: the fund could lose money if the companies it invests in do poorly, or if interest rates change. Past success doesn't mean future results will be the same. UBS says to keep an eye on how central banks act, how the fund performs, and whether it fits with what you want from your investments."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "2a82430aa226fb8d887206d0b273aa92abc7e04335ee44d227623db1185e6687",
+    "source": {
+      "filename": "1676713-de-Investment Funds_de_1628310.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676713-de-Investment Funds_de_1628310.pdf",
+      "filesize_bytes": 603979,
+      "ingested_at": "2025-09-26T18:01:43.836868+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS's Chief Investment Office (CIO) views the Indian market as attractive due to high GDP growth rates and favorable demographics. The CIO forecasts 12% earnings growth for the MSCI India in 2025 and 14% in 2026. Impact: The Goldman Sachs India Equity Fund is recommended for exposure to Indian equities. It aims to outperform the MSCI India IMI NR USD Index through active management with a high active share (typically over 65%). The fund focuses on fundamental analysis and is managed by a specialized in-house research team. Risks: The fund primarily invests in emerging market equities, which are subject to higher volatility and liquidity risks. Additional risks include regulatory, legal, and political uncertainties. What to watch: Monitor market conditions, earnings growth, and the fund's active share. Note: Past performance is not indicative of future results. This document is for marketing purposes and not personal investment advice. Disclaimer: UBS is not responsible for any losses or damages arising from the use of this document. The fund's prospectus and KIID should be consulted for full risk disclosure.",
+      "general": "UBS's investment team sees India as a promising market due to strong economic growth and demographics. They recommend the Goldman Sachs India Equity Fund for those looking to invest in Indian stocks. This fund aims to beat the MSCI India Index by actively managing a portfolio of all market caps, focusing on companies with strong fundamentals. However, investing in emerging markets like India comes with higher risks, including market volatility and potential regulatory issues. Past performance is not a guarantee of future results. This document is for marketing purposes and not personal investment advice. Always read the fund's prospectus and KIID for full risk details."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "5d9f538612d9f233f8124ae1fe20c9a7f4c1ac5aa9289f51dd4a8b687352ebf9",
+    "source": {
+      "filename": "1676713-en-Investment Funds_en_1628133.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676713-en-Investment Funds_en_1628133.pdf",
+      "filesize_bytes": 597812,
+      "ingested_at": "2025-09-26T18:01:51.314899+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS Chief Investment Office views India’s market as attractive due to high structural GDP growth and favorable demographics. The Goldman Sachs India Equity Fund is a preferred solution for investing in India equities. Impact: The fund aims to outperform the MSCI India IMI NR USD index with 12% EPS growth in fiscal year 2025 and 14% in 2026. Risks: The fund invests in emerging market shares, which are subject to higher price fluctuations and risks due to lower liquidity and possible lack of adequate financial, legal, social, political, and economic structures. What to watch: Monitor market conditions, fund performance, and any changes in the fund’s strategy or risk profile. Past performance is not indicative of future results.",
+      "general": "UBS recommends the Goldman Sachs India Equity Fund for investing in India's growing market. The fund aims to beat the MSCI India index with 12% growth this year and 14% next year. However, it comes with risks common to emerging markets, such as higher price swings and less stable financial systems. UBS warns past performance doesn't guarantee future results and suggests keeping an eye on market conditions and fund performance."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "20c55b8b54567712b6bd6b8bde951e2534c047262f4f2d1e67a416cc510bb518",
+    "source": {
+      "filename": "1676714-en-Investment Funds_en_1627984.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676714-en-Investment Funds_en_1627984.pdf",
+      "filesize_bytes": 599447,
+      "ingested_at": "2025-09-26T18:01:59.219302+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates gold to continue its 2025 gains due to low interest rates, geopolitical risks, and US debt concerns. The CIO also sees long-term opportunities in copper and transition metals due to rising demand in power generation, storage, and electric transport. Impact: To address the complexities of direct metal exposure, UBS recommends the VanEck Global Mining ETF, which offers broad global exposure to mining companies. Risks: The ETF is subject to equity market fluctuations, emerging market risks, and specific mining sector risks including currency fluctuations, governmental interference, and higher inflation. What to watch: Monitor gold and copper trends, geopolitical developments, and mining sector performance. Past performance is no indication of future results.",
+      "general": "UBS predicts gold will keep rising in 2025 due to low interest rates and global tensions. They also see a long-term opportunity in copper and other metals used in renewable energy. To invest in this trend, UBS suggests the VanEck Global Mining ETF, which invests in companies involved in metal extraction. However, this investment comes with risks like market volatility and potential issues in emerging markets. UBS advises monitoring gold and copper prices, global events, and the mining industry for changes."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "f7258bd610cc8e1042129ff5bbf46c9dd1366966e85efdf85d7ceb67651009cd",
+    "source": {
+      "filename": "1676732-en-Investment Funds_en_1628014.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676732-en-Investment Funds_en_1628014.pdf",
+      "filesize_bytes": 598000,
+      "ingested_at": "2025-09-26T18:02:06.115449+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates further central bank interest rate cuts, reducing cash returns. Investment grade bonds are seen as attractive due to current yields. Impact: iShares iBonds ETFs offer exposure to investment grade, fixed rate, USD or EUR denominated corporate bonds with defined maturities. These products provide diversification, transparency, and flexibility. Risks: Fixed income securities carry credit risk, with potential impacts from interest rate changes, issuer defaults, and credit rating downgrades. What to watch: Central bank actions, credit market conditions, and interest rate trends. This document is for marketing purposes and not investment advice.",
+      "general": "UBS expects central banks to cut interest rates, making bonds more attractive. They suggest investing in iShares iBonds ETFs, which offer diversified exposure to investment grade bonds with fixed rates in USD or EUR, maturing in specific years. These ETFs provide transparency and flexibility but carry risks like credit defaults and interest rate changes. This information is for marketing and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "27125de2af1772eeb4d043d7cbc1363befa48cbd2a06d15424bb4128619b14a1",
+    "source": {
+      "filename": "1676733-de-Investment Funds_de_1628313.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676733-de-Investment Funds_de_1628313.pdf",
+      "filesize_bytes": 607019,
+      "ingested_at": "2025-09-26T18:02:15.023525+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS's Chief Investment Office (CIO) anticipates positive equity market prospects for 2025, driven by a robust US economy and lower Fed interest rates. Impact: The CIO recommends entrusting global equity investments to top managers due to the complexity of managing global equity exposure. Risks: The fund invests in equities, which carries higher risk than cash or bonds. Performance can vary due to market conditions and active management. What to watch: Market conditions, Fed policy, and fund performance. The Capital Group New Perspective Fund offers extensive research, a diversified portfolio, and a proven track record of outperformance. However, past performance is not indicative of future results, and the fund's value can fluctuate due to market changes.",
+      "general": "UBS's investment experts predict a positive outlook for stocks in 2025, thanks to a strong US economy and lower interest rates. However, managing global stock investments is tricky, so they suggest using top fund managers. One option is the Capital Group New Perspective Fund, which has a long history of success and a diversified portfolio. But remember, past performance doesn't guarantee future results, and the fund's value can go up or down with market conditions. The fund invests in stocks, which are riskier than cash or bonds. It's also managed actively, so its performance might not always match the broader market. The fund's value can also be affected by currency changes. Overall, while the fund has a good track record, investing in it still comes with risks."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "9fe2b532a58f2aa18835a33e065d58ce58e407ff86917f7854e56f285143479f",
+    "source": {
+      "filename": "1676733-en-Investment Funds_en_1628131.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676733-en-Investment Funds_en_1628131.pdf",
+      "filesize_bytes": 599423,
+      "ingested_at": "2025-09-26T18:02:23.697846+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS Chief Investment Office (CIO) believes equities will continue to perform well in 2025 due to resilient US growth and lower Fed rates. The Capital Group New Perspective Fund is recommended for its large research resources, unconstrained investing, long-term track record, access to top talent, and diversification.  Impacts: The fund offers a well-diversified portfolio of around 200-250 holdings managed by experienced portfolio managers.  Risks: The fund invests in equities, which are riskier than cash or bonds. Performance can deviate from the broader market due to active management. Currency fluctuations and other risks are outlined in the KID and prospectus.  What to watch: Monitor macroeconomic conditions, market sentiment, and fund performance.  Note: This document is for marketing purposes and not personal investment advice.",
+      "general": "UBS's investment team thinks stocks will keep rising in 2025 due to strong US growth and lower interest rates. They suggest the Capital Group New Perspective Fund because it has a big team of experienced managers, a long history of doing well, and a diversified portfolio. But, like all stock investments, this fund can lose value if the market goes down or if the managers make bad choices. It's also affected by changes in currency values. So, while it might be a good choice for some, it's not for everyone, and past success doesn't mean it will do well in the future. This is just a suggestion, not personal advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "745dfd76896c7c5d142df8e21c5b5b84181c0bb4f7e56639d495184cce18d6f3",
+    "source": {
+      "filename": "1676737-de-Investment Funds_de_1628305.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676737-de-Investment Funds_de_1628305.pdf",
+      "filesize_bytes": 605378,
+      "ingested_at": "2025-09-26T18:02:34.847931+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The transition to a blue economy involves new and altered revenue and cost structures. The UN High Seas Treaty marked a significant regulatory shift, impacting existing revenue streams. Opportunities arise from adapting business models to this new reality. Early engagement in innovative markets allows companies to set prices and secure market share. Investors can influence transition changes through company engagement.  \nImpact: UBS's Rockefeller Ocean Engagement Fund offers a solution. It is an actively managed equity fund focusing on 50 high-conviction global companies in the blue economy theme. The fund leverages expertise from Rockefeller Asset Management and The Ocean Foundation. It aims to generate returns through consistent investments and shareholder engagement, driving positive change for ocean health.  \nRisks: The fund is subject to stock market volatility, concentrated in small and mid-cap companies, and may use derivatives, leading to counterparty and liquidity risks. It may also invest in less liquid instruments. Past performance is not indicative of future results.  \nWhat to watch: Monitor regulatory developments, company adaptability, and the fund's active management approach.  \nNote: This document is for marketing purposes and not personal investment advice. It is not a research report, investment recommendation, or offer. It may not be suitable for all investors. Additional risks are detailed in the fund prospectus and Key Information Document.",
+      "general": "The shift to a 'blue economy'—one that prioritizes sustainable ocean use—brings new opportunities and challenges. A key regulatory change, the UN High Seas Treaty, is reshaping how companies operate and profit. UBS's Rockefeller Ocean Engagement Fund is designed to help investors benefit from this shift. It focuses on 50 carefully selected companies worldwide that are adapting to and driving this new economy. The fund aims to both generate returns and support positive change for ocean health. However, it comes with risks, including market volatility and potential losses due to its focus on smaller companies and active management. Past performance is no guarantee of future results. This fund is part of UBS's marketing efforts and not personal investment advice. Always review the full fund prospectus and consider your own financial situation before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "e0d7a04297d6f0b2677a7a1fb2e6627891855b58a335010f83d18dfc93ede978",
+    "source": {
+      "filename": "1676737-en-Investment Funds_en_1628151.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676737-en-Investment Funds_en_1628151.pdf",
+      "filesize_bytes": 603114,
+      "ingested_at": "2025-09-26T18:02:43.537709+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The transition to a blue economy presents new revenue opportunities and regulatory challenges, as highlighted by the United Nations High Seas Treaty. Impact: This shift creates investment opportunities for companies adapting to new regulations and for investors seeking to support sustainable ocean health. Risks: The fund may experience significant fluctuations due to equity investments, particularly in small and mid-cap companies, and concentration risks. What to watch: Performance of the fund, regulatory developments, and company adaptation to blue economy principles. The UBS Rockefeller Ocean Engagement Fund offers a concentrated portfolio of ~50 high conviction stocks, leveraging UBS GWM CIO research and Rockefeller Asset Management expertise. It aims to generate returns while promoting positive change for ocean health through active engagement. Risks include market volatility, concentration, and derivative-related risks. Past performance is not indicative of future results. This document is for marketing purposes and should not be considered as personal investment advice.",
+      "general": "The United Nations High Seas Treaty has accelerated the transition to a blue economy, creating new investment opportunities and challenges. Companies adapting to these changes can set prices and capture market share. The UBS Rockefeller Ocean Engagement Fund invests in companies focused on sustainable ocean health, offering a concentrated portfolio of ~50 stocks. This fund leverages UBS and Rockefeller Asset Management expertise to generate returns while promoting positive change. However, it carries risks like market volatility and concentration. The fund's performance may fluctuate and past results don't guarantee future success. This information is for marketing purposes and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "73b984869cea661e9eecdec7983ec27531f9c5472b02d7b37202ac450887a0a8",
+    "source": {
+      "filename": "1676754-en-Investment Funds_en_1628008.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676754-en-Investment Funds_en_1628008.pdf",
+      "filesize_bytes": 597143,
+      "ingested_at": "2025-09-26T18:02:50.744367+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS CIO anticipates further central bank interest rate cuts, reducing cash returns. CIO recommends investment grade bonds for attractive yields and diversified fixed income strategies.  Impact: PIMCO GIS Global Bond Fund offers high quality, diversified, and actively managed fixed income exposure with consistent long-term performance.  Risks: Fixed income securities carry liquidity, credit, currency, and counterparty risks. Exchange rate changes may affect investment value.  What to watch: Central bank actions, global economic trends, and fund performance.  This document is for marketing purposes and should not be considered as personal investment advice.",
+      "general": "UBS CIO expects central banks to cut interest rates, making cash returns less attractive. They recommend high-quality bonds and diversified fixed income strategies. One solution is the PIMCO GIS Global Bond Fund, which offers high-quality, globally diversified, and actively managed fixed income exposure with consistent long-term performance. However, investing in fixed income carries risks like liquidity, credit, currency, and counterparty risks. Exchange rate changes can also affect investment value. This information is for marketing purposes and should not be used as personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "ea3ebddad476b090dc8266f59001364e809327274167b551cd9c4e12fd4df85b",
+    "source": {
+      "filename": "1676772-en-Investment Funds_en_1628012.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676772-en-Investment Funds_en_1628012.pdf",
+      "filesize_bytes": 597868,
+      "ingested_at": "2025-09-26T18:02:58.225522+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: Our CIO anticipates further central bank rate cuts, reducing cash returns. Investment grade bonds are seen as attractive due to higher yields than government bonds. Managing fixed income globally requires expertise, which we recommend delegating to best-in-class managers.  Impact: The UBS USD Corporates Bond Fund offers a diversified, unconstrained portfolio of US investment grade corporate bonds with active management to capture higher returns.  Risks: The fund carries credit risk and is sensitive to interest rate changes, with potential for default and counterparty risks.  What to watch: Economic conditions, sector selection, and credit ratings will influence portfolio performance.  Past performance is not indicative of future results, and suitability depends on risk tolerance and capacity.  This document is for marketing purposes and not personal investment advice.",
+      "general": "UBS expects central banks to cut interest rates, making investment grade bonds more attractive. Their USD Corporates Bond Fund offers a diversified, actively managed portfolio of US corporate bonds, aiming for higher returns than government bonds. However, it carries risks like credit and interest rate sensitivity. The fund is recommended for those with appropriate risk tolerance and capacity, but past performance is no guarantee of future results. This information is for marketing and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "b21bbe10598830a71822e8a0bccbc4d2102a974a2fbf422b45a8049862b7a461",
+    "source": {
+      "filename": "1676773-de-Investment Funds_de_1628307.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676773-de-Investment Funds_de_1628307.pdf",
+      "filesize_bytes": 604576,
+      "ingested_at": "2025-09-26T18:03:09.775482+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The UBS Chief Investment Office (CIO) anticipates transformative growth in the global energy sector, driven by increasing electricity demand from AI data centers, industrial electrification, electric vehicles, and climate goals. This shift requires USD 3 trillion in annual investments by 2030, creating opportunities in power generation, infrastructure, and resources.  \nImpact: The Robeco Smart Energy Equities Fund offers exposure to companies benefiting from the transition to clean energy and energy efficiency solutions. It invests globally in 40-70 cyclical, growth-oriented stocks and small caps, managed by energy and alternative energy experts. The fund is priced attractively for contractual clients.  \nRisks: The fund is subject to equity market volatility and thematic risks. A minimum five-year investment horizon is recommended. Past performance is not indicative of future results.  \nWhat to watch: Monitor global energy demand trends, regulatory changes, and technological advancements in clean energy and smart mobility.  \nDisclaimer: This document is for marketing purposes only and not personal investment advice. It is not a research report, investment recommendation, or offer to buy or sell securities. It is not tailored to individual client needs and may not be suitable for all investors. UBS assumes no liability for the content or use of this document.",
+      "general": "The UBS Chief Investment Office sees big changes coming in the global energy market. More people and businesses need electricity, especially for things like AI data centers, electric cars, and industry. This could mean big investments in clean energy and smart tech. UBS has a fund called Robeco Smart Energy that invests in companies making these changes. It's for people who want to invest in this trend but should know it can be risky and past results don't promise future success. The fund focuses on 40-70 big and small companies working on clean energy and smart solutions. It's managed by experts and is priced to be good for long-term investors. But it's not for everyone and past performance isn't a guarantee of future results. The fund's risks include market ups and downs and the chance that some of the companies might not do as well as expected. UBS says this is just for marketing and not personal advice. They also remind people to check the fine print and talk to a professional before investing."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "c78ff41ad5d8170a35c996c6f7317f9bd9d5ee6fc9f62be5b5c9f2a4e623f48c",
+    "source": {
+      "filename": "1676773-en-Investment Funds_en_1628143.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676773-en-Investment Funds_en_1628143.pdf",
+      "filesize_bytes": 597831,
+      "ingested_at": "2025-09-26T18:03:19.210770+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Chief Investment Office (CIO) at UBS believes the power and resources sector is poised for transformational growth, driven by increasing electricity demand from AI data centers, industrial electrification, electric vehicles, and global climate goals. This shift is expected to require USD 3 trillion annually by 2030, creating significant investment opportunities in power generation, grid infrastructure, and natural resources.\nImpact: The Robeco Smart Energy Equities Fund offers exposure to companies benefiting from this transformation, with a focus on clean energy, energy efficiency, and smart mobility. The fund's characteristics include a portfolio of 40-70 cyclical, higher growth stocks, including small caps, managed by experts in the energy or alternative energy fields. Attractively priced share classes are available for contracted clients.\nRisks: The fund is subject to equity market volatility and may require a minimum investment horizon of five years. Focusing on specific themes may introduce additional risks. Past performance is not indicative of future results. This information is for marketing purposes and should not be considered personal investment advice.\nWhat to watch: Monitor the fund's performance, market trends in clean energy and electrification, and regulatory changes affecting the sector.",
+      "general": "UBS's Chief Investment Office sees big growth in the power and resources sector due to rising demand for electricity from tech, industry, and electric vehicles. They recommend the Robeco Smart Energy fund for investors looking to benefit from this trend. The fund invests in companies working on clean energy and smart mobility solutions. However, it comes with risks like market volatility and a need for a long-term investment view. This is for marketing purposes and not personal advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "a3357433057960f21d7a8ca8214033898f5a2f0279d675d95a0ad0b444be2a8d",
+    "source": {
+      "filename": "1676773-fr-Investment Funds_fr_1628730.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1676773-fr-Investment Funds_fr_1628730.pdf",
+      "filesize_bytes": 597532,
+      "ingested_at": "2025-09-26T18:03:28.412310+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Chief Investment Office (CIO) of UBS highlights the transformative growth potential in the energy and resources sectors, driven by increasing electricity demand due to AI data centers, industrial electrification, electric vehicles, and climate goals. The RobecoSAM Smart Energy Equities Fund is a thematic investment solution offering exposure to companies benefiting from the transition to clean energy and energy efficiency.  Impacts: The fund provides international diversification across 40-70 growth-oriented equities, including small-cap exposure, managed by sector specialists. Risks: The fund is subject to equity market volatility and requires a minimum five-year investment horizon. Past performance is not indicative of future results. What to watch: Monitor global energy transition trends, regulatory changes, and company-specific developments. Risks: Equity market fluctuations, thematic risks, and regulatory changes.  Disclaimer: This document is for marketing purposes only and does not constitute personalized investment advice. For full risk disclosure, refer to the Key Information Document (KID) and fund prospectus.",
+      "general": "UBS highlights the growing demand for electricity due to AI data centers, electric vehicles, and climate goals. The Robeco Smart Energy fund invests in companies transitioning to clean energy and energy efficiency. It offers international diversification with 40-70 growth stocks, including small caps, managed by energy specialists. However, the fund is subject to market volatility and requires a long-term investment horizon. Past performance is not a guarantee of future results. UBS emphasizes that this is for marketing purposes and not personalized investment advice. For full risk details, see the fund's documents."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "eb5478767f8980a391522918fc77f5c0d12cbd15d81848bc4f0d6de0c42e2d98",
+    "source": {
+      "filename": "1726112-de-EQ Structured Products_de_1629489.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1726112-de-EQ Structured Products_de_1629489.pdf",
+      "filesize_bytes": 331130,
+      "ingested_at": "2025-09-26T18:03:43.084606+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS offers an Autocall BRC product for investors seeking exposure to US technology stocks, specifically Microsoft, Alphabet, and Amazon. The product provides a 10.5% coupon payment and 100% nominal value redemption if no barrier (55.0% to 60.0%) is breached. It can be issued in USD and is available for subscription until 9 July 2025. The product is designed to offer a defensive equity strategy with potential for better performance than direct investments in stable markets. The UBS CIO expects continued short-term volatility but believes the long-term AI trend will drive tech stocks upward. The product is suitable for investors willing to take on the risk of the weakest performing stock among the three tech giants.\n\nImpact: The Autocall BRC product offers a structured way to generate returns from US technology stocks with a fixed coupon and potential for full nominal value redemption. It is designed to appeal to investors seeking defensive equity exposure and willing to accept the risk of the weakest stock among the three tech giants.\n\nRisks: The product's return is limited to the coupon payment, and redemption is tied to the worst-performing stock if any barrier is breached. There is also a risk of reduced reinvestment opportunities if the product is called early. Additionally, investors are fully exposed to the issuer's credit risk, which could lead to a total loss of capital in the event of issuer default.\n\nWhat to watch: Monitor the performance of the underlying stocks, market volatility, and any changes in the issuer's creditworthiness. Also, keep an eye on the product's subscription window and any updates from UBS regarding the product's terms or market conditions.\n\nNote: This summary is for marketing purposes and does not constitute investment advice. It is not a research report, investment recommendation, or an offer to buy or sell securities. The product may not be suitable for all investors, and its availability and suitability may vary by jurisdiction. Investors should carefully review the product documentation and consider their own investment objectives, financial situation, and risk tolerance before investing.",
+      "general": "UBS is offering a product called Autocall BRC that lets you invest in US tech stocks like Microsoft, Alphabet, and Amazon. You get a 10.5% return every year, and if the stocks don't drop too much, you get your money back. But if one of the stocks does poorly, you might not get the full amount back. The product is good for people who want to invest in tech but don't want to take too much risk. The bank thinks tech stocks will do well in the long run because of AI, but there might be ups and downs in the short term. You can buy this product until July 9, 2025, and it's easy to do through UBS's online banking. But be careful: if the bank has money trouble or the stocks drop too much, you could lose some or all of your money. This product is for people who understand the risks and want a structured way to invest in tech stocks."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "9433f43e6e2057b0c1d9ddfdae704591ac5b9467b5e6f11dc39919dbbab680df",
+    "source": {
+      "filename": "1726112-en-EQ Structured Products_en_1629443.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1726112-en-EQ Structured Products_en_1629443.pdf",
+      "filesize_bytes": 328284,
+      "ingested_at": "2025-09-26T18:03:52.220193+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: The Autocall BRC on US Tech stocks is a structured product offering exposure to Microsoft, Alphabet, and Amazon. It provides a 10.5% coupon payment and 100% nominal value redemption if no barrier is breached. The product is issued by UBS and available until 09.07.2025.  \nImpact: This product offers a yield-generating opportunity with defensive equity exposure to global tech companies, which have shown resilient growth. It outperforms direct investment in stable markets.  \nRisks: Return is limited to the coupon payment. Early redemption may not allow reinvestment at the same conditions. Investors are fully exposed to the issuer's default risk.  \nWhat to watch: Near-term volatility, AI trend driving tech stocks, and issuer default risk.  \nNote: This material is for marketing purposes and should not be considered as personal investment advice.",
+      "general": "UBS is offering a structured product called Autocall BRC on US Tech stocks, which includes Microsoft, Alphabet, and Amazon. It provides a 10.5% coupon payment and 100% redemption if no barrier is breached. The product is available until 09.07.2025. This product is designed for investors seeking yield with defensive equity exposure to tech companies, which have shown strong growth. However, there are risks, including limited return, potential early redemption issues, and issuer default risk. Investors should monitor near-term volatility and the AI trend driving tech stocks. This product is for marketing purposes and not personal investment advice."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  },
+  {
+    "_id": "0c6f380d2b1fbf08005ece366190403bdbc0f9c584a4965b267dde5b4e42dd9d",
+    "source": {
+      "filename": "1957815-de-TMOkbmdlcmZyaXN0aWdlIEFubGFnZW4=_de_1633811.pdf",
+      "path": "C:\\Users\\shouvik\\Desktop\\Hackathon Zurich\\Financial-Peace-of-Mind\\data\\Research\\1957815-de-TMOkbmdlcmZyaXN0aWdlIEFubGFnZW4=_de_1633811.pdf",
+      "filesize_bytes": 434331,
+      "ingested_at": "2025-09-26T18:04:02.369520+00:00"
+    },
+    "summaries": {
+      "banking_lingo": "Context: UBS is integrating its long-term investment themes of E-commerce, Consumer Experiences, and Metaverse into a new theme, 'The Digital Consumer.' This reflects the convergence of digital transformation and consumer behavior. The integration is driven by shared factors like digitalization and AI, which are reshaping traditional consumption patterns and creating new opportunities.  \nImpact: The new theme provides a holistic view of how technology and societal changes influence consumer spending, with a focus on experiences over possessions. This shift is driven by younger generations and the growing influence of social media.  \nRisks: Risks include market volatility due to rapid technological changes, regulatory challenges, and potential overvaluation of emerging tech sectors. The integration of themes may also lead to concentration risks if not diversified properly.  \nWhat to watch: Monitor the development of AI applications in consumer experiences, regulatory responses to digital privacy and data use, and the growth of immersive technologies like the Metaverse. Also, track demographic changes and their impact on consumer spending patterns.  \n",
+      "general": "UBS is combining its long-term investment themes related to e-commerce, consumer experiences, and the Metaverse into a new theme called 'The Digital Consumer.' This reflects how technology, especially AI and digital platforms, is changing how people buy and experience products. Younger people are more interested in experiences and sharing them online, which is driving this shift. The new theme aims to capture the broader impact of digitalization on consumer behavior and investment opportunities. However, there are risks, such as market volatility due to rapid tech changes and potential overvaluation of related stocks. It's important to watch how AI improves consumer experiences, how regulations affect digital privacy, and the growth of immersive technologies like the Metaverse. This shift could also lead to new investment opportunities in areas like virtual events and experiences, but it requires careful diversification to manage risks."
+    },
+    "meta": {
+      "provider": "Swisscom Apertus (OpenAI-compatible)",
+      "model": "swiss-ai/Apertus-70B",
+      "prompt_version": "apertus-v1.3-json",
+      "language": "en",
+      "length_strategy": "single_call",
+      "chunking": {
+        "chunk_size_chars": 120000,
+        "overlap_chars": 2000,
+        "num_chunks": 1
+      }
+    }
+  }
+]
